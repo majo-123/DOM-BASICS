@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+.transition{
+    @apply md:text-white p-4 rounded-md transition-colors duration-300;
+}
+.color-transition{
+@apply text-center p-5 bg-pink-100 col-span-3 md:bg-gray-700 border lg:bg-pink-800;
+
+}
+.color-transition1{
+    @apply text-center p-5 bg-pink-100 col-span-3 md:bg-pink-800 border lg:bg-pink-800;
+}
+
+.color-transition-2 {
+    @apply text-center p-5 bg-pink-300 col-span-3 md:bg-gray-700  lg:bg-pink-900 transition;
+}
+.color-transition-3 {
+    @apply text-center p-5 bg-pink-300 col-span-3 md:bg-pink-800  lg:bg-pink-900
+}
+.font {
+    @apply font-medium;
+}
