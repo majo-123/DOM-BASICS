@@ -5,80 +5,129 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link href="./output.css" rel="stylesheet">
 </head>
-<body>
-
-    <h1 class=" text-center m-10 text-3xl font-light font-serif p-0.5">Cart System</h1>
-
-    
- 
-  <section class = "m-5 bg-gray-200 p-10"> 
-    <h1 class=" text-center m-10 text-3xl font-light font-serif p-0.5" > PRODUCTS</h1>
-    <article class ="grid grid-cols-1 md:grid-cols-6 lg:grid-cols-12 gap-5" >
-
-      <div class ="color-transition-3 transition font"  > 
-         <img src="./assets/img/belo.avif" alt="Picture 1" class="w-full h-40 object-cover rounded-lg">
-        Belo Suncreen <p class = font-light>Php 500.00</p></div>
-
-
-      <div class = "color-transition transition font text-semi"> 
-         <img src="./assets/img/anessa.avif" alt="Picture 1" class="w-full h-40 object-cover rounded-lg">
-         Anessa Perfect UV Sunscreen  <p class = font-light>Php 399.00</p></div>
-
-      <div class=" color-transition-2 transition font">
-        <img src="./assets/img/cele.jpg" alt="Picture 1" class="w-full h-40 object-cover rounded-lg">
-         Céleteque DermoScience Sunscreen  <p class = font-light>Php 499.00</p> </div>
-
-      <div class = "color-transition1 transition font">
-        <img src="./assets/img/luxe.webp" alt="Picture 1" class="w-full h-40 object-cover rounded-lg">
-        Luxe Organix Aqua Daily Sunscreen <p class = font-light>Php 300.00</p></div>
-
-      <div class = "color-transition-3 transition font"> 
-        <img src="./assets/img/cosrx.avif" alt="Picture 1" class="w-full h-40 object-cover rounded-lg">
-        COSRX Aloe Soothing Sun Cream <p class = font-light>Php 300.00</p></div>
-
-      <div class = "color-transition transition font"> 
-        <img src="./assets/img/niv.webp" alt="Picture 1" class="w-full h-40 object-cover rounded-lg">
-        NIVEA Sun Protect & Moisture Lotion  <p class = font-light>Php 400.00</p></div>
-
-      <div class = "color-transition-2 transition font">
-         <img src="./assets/img/fr.avif" alt="Picture 1" class="w-full h-40 object-cover rounded-lg">
-        Face Republic Glow Screen Sun Gel <p class = font-light>Php 400.00</p></div>
-
-      <div class = "color-transition1  transition font"> 
-        <img src="./assets/img/hg.jpg" alt="Picture 1" class="w-full h-40 object-cover rounded-lg">
-        Hello Glow 3-in-1 Lightweight Sun Care Gel <p class = font-light>Php 600.00</p></div>
-
-      <div class = "color-transition-3 transition font">
-        <img src="./assets/img/lan.jpg" alt="Picture 1" class="w-full h-40 object-cover rounded-lg"> 
-        Lana Skin Protect Sunscreen <p class = font-c:\Users\Marjorie\Downloads\lan.jpglight>Php 500.00</p></div>
-
-      <div class = "color-transition transition font"> 
-        <img src="./assets/img/can.png" alt= " Picture 1" class="w-full h-40 object-cover rounded-lg">
-        Canmake Tokyo Mermaid Skin Gel UV <p class = font-light>Php 300.00</p> </div>
-
-      <div class = "color-transition-3  transition font">
-        <img src="./assets/img/blk.webp" alt="Picture 1" class="w-full h-40 object-cover rounded-lg">
-        BLK Cosmetics Universal Sheer Sunscreen Primer Stick <p class = font-light>Php400.00</p></div>
-
-      <div class = "color-transition1 transition font">
-        <img src="./assets/img/nu.webp" alt="Picture 1" class="w-full h-40 object-cover rounded-lg">
-         Neutrogena Ultra Sheer Dry-Touch Sunscreen <p class = font-light>Php 700.00</p></div>
- 
+<body class="bg-pink-10">
+  <main class="m-10" id="main"> 
+  <h1 class="text-center m-10 text-3xl font-bold font-serif p-0.5">CART SYSTEM</h1>
+  <section class="flex flex-col lg:flex-row gap-6 m-5">
+    <article class="flex-1 bg-gray-200 p-6 rounded-2xl shadow-md">
+      <h2 class="text-center mb-10 text-3xl font-light font-serif">PRODUCTS</h2>
 
 
 
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <div class="product-box" >
+          <img src="./assets/img/belo.png" alt="Belo" class="w-full h-40 object-cover rounded-lg">
+          <p>Belo Sunscreen</p>
+          <p class="font-light">Php 500.00</p>
+          <button class="btn-add bg-pink-300 hover:bg-pink-400 text-white px-4 py-2 mt-2 rounded" data-name="Belo Sunscreen" data-price="500">Add to Cart</button>
+        </div>
+
+        <div class="product-box">
+          <img src="./assets/img/anessa.png" alt="Anessa" class="w-full h-40 object-cover rounded-lg">
+          <p>Anessa Perfect UV Sunscreen</p>
+          <p class="font-light">Php 399.00</p>
+          <button class="btn-add bg-pink-300 hover:bg-pink-400 text-white px-4 py-2 mt-2 rounded" 
+                  data-name="Anessa Perfect UV Sunscreen" data-price="399">Add to Cart</button>
+        </div>
+
+        <div class="product-box">
+          <img src="./assets/img/cele.png" alt="Celeteque" class="w-full h-40 object-cover rounded-lg">
+          <p>Céleteque Sunscreen</p>
+          <p class="font-light">Php 499.00</p>
+          <button class="btn-add bg-pink-300 hover:bg-pink-400 text-white px-4 py-2 mt-2 rounded" 
+                  data-name="Céleteque Sunscreen" data-price="499">Add to Cart</button>
+        </div>
+
+        <div class="product-box">
+          <img src="./assets/img/luxe.png" alt="Luxe" class="w-full h-40 object-cover rounded-lg">
+          <p>Luxe Organix Aqua Daily Sunscreen</p>
+          <p class="font-light">Php 300.00</p>
+          <button class="btn-add bg-pink-300 hover:bg-pink-400 text-white px-4 py-2 mt-2 rounded" 
+                  data-name="Luxe Organix Aqua Daily Sunscreen" data-price="300">Add to Cart</button>
+        </div>
+
+        <div class="product-box">
+          <img src="./assets/img/cosrx.png" alt="COSRX" class="w-full h-40 object-cover rounded-lg">
+          <p>COSRX Aloe Soothing Sun Cream</p>
+          <p class="font-light">Php 300.00</p>
+          <button class="btn-add bg-pink-300 hover:bg-pink-400 text-white px-4 py-2 mt-2 rounded" 
+                  data-name="COSRX Aloe Soothing Sun Cream" data-price="300">Add to Cart</button>
+        </div>
+
+        <div class="product-box">
+          <img src="./assets/img/niv.png" alt="NIVEA" class="w-full h-40 object-cover rounded-lg">
+          <p>NIVEA Sun Protect & Moisture Lotion</p>
+          <p class="font-light">Php 400.00</p>
+          <button class="btn-add bg-pink-300 hover:bg-pink-400 text-white px-4 py-2 mt-2 rounded" 
+                  data-name="NIVEA Sun Protect & Moisture Lotion" data-price="400">Add to Cart</button>
+        </div>
+
+        <div class="product-box">
+          <img src="./assets/img/fr.png" alt="Face Republic" class="w-full h-40 object-cover rounded-lg">
+          <p>Face Republic Glow Screen Sun Gel</p>
+          <p class="font-light">Php 400.00</p>
+          <button class="btn-add bg-pink-300 hover:bg-pink-400 text-white px-4 py-2 mt-2 rounded" 
+                  data-name="Face Republic Glow Screen Sun Gel" data-price="400">Add to Cart</button>
+        </div>
+
+        <div class="product-box">
+          <img src="./assets/img/hg.png" alt="Hello Glow" class="w-full h-40 object-cover rounded-lg">
+          <p>Hello Glow 3-in-1 Lightweight Sun Care Gel</p>
+          <p class="font-light">Php 600.00</p>
+          <button class="btn-add bg-pink-300 hover:bg-pink-400 text-white px-4 py-2 mt-2 rounded" 
+                  data-name="Hello Glow 3-in-1 Lightweight Sun Care Gel" data-price="600">Add to Cart</button>
+        </div>
+
+        <div class="product-box">
+          <img src="./assets/img/lan.png" alt="Lana" class="w-full h-40 object-cover rounded-lg">
+          <p>Lana Skin Protect Sunscreen</p>
+          <p class="font-light">Php 500.00</p>
+          <button class="btn-add bg-pink-300 hover:bg-pink-400 text-white px-4 py-2 mt-2 rounded" 
+                  data-name="c:\Users\Marjorie\AppData\Local\Temp\811a338c-1818-4e7a-b3d4-69d402121002_Untitled design (1).zip.002\10.png data-price="500">Add to Cart</button>
+        </div>
+
+        <div class="product-box">
+          <img src="./assets/img/can.png" alt="Canmake" class="w-full h-40 object-cover rounded-lg">
+          <p>Canmake Tokyo Mermaid Skin Gel UV</p>
+          <p class="font-light">Php 300.00</p>
+          <button class="btn-add bg-pink-300 hover:bg-pink-400 text-white px-4 py-2 mt-2 rounded" 
+                  data-name="Canmake Tokyo Mermaid Skin Gel UV" data-price="300">Add to Cart</button>
+        </div>
+
+        <div class="product-box">
+          <img src="./assets/img/blk.png" alt="BLK" class="w-full h-40 object-cover rounded-lg">
+          <p>BLK Cosmetics Universal Sheer Sunscreen Primer Stick</p>
+          <p class="font-light">Php 400.00</p>
+          <button class="btn-add bg-pink-300 hover:bg-pink-400 text-white px-4 py-2 mt-2 rounded" 
+                  data-name="BLK Cosmetics Universal Sheer Sunscreen Primer Stick" data-price="400">Add to Cart</button>
+        </div>
+
+        <div class="product-box">
+          <img src="./assets/img/nu.png" alt="Neutrogena" class="w-full h-40 object-cover rounded-lg">
+          <p>Neutrogena Ultra Sheer Dry-Touch Sunscreen</p>
+          <p class="font-light">Php 700.00</p>
+          <button class="btn-add bg-pink-300 hover:bg-pink-400 text-white px-4 py-2 mt-2 rounded" 
+                  data-name="Neutrogena Ultra Sheer Dry-Touch Sunscreen" data-price="700">Add to Cart</button>
+        </div>
+      </div>
     </article>
 
+    <!-- CART lang -->
+    <section class="w-1/3 bg-gray-200 p-10 rounded-2xl shadow-md" id="main">
+      <h1 class="text-center mb-6 text-3xl font-light font-serif">🛒 CART</h1>
+      <div id="cart-items" class="bg-white p-5 rounded-lg shadow-inner min-h-[150px]">
+      </div>
+
+      
+    </section>
   </section>
 
+  <script src="/process.js">
+   
+  </script>
 
-    <section class = "m-5 bg-gray-200 p-10"> 
-
-
-    <h1 class=" text-center m-10 text-3xl font-light font-serif p-0.5" > CARTS</h1>
-
- 
-
-
+  </main>
 </body>
+
 </html>
